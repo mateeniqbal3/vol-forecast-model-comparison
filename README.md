@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/mateeniqbal3/vol-forecast-model-comparison/actions/workflows/ci.yml/badge.svg)](https://github.com/mateeniqbal3/vol-forecast-model-comparison/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25874841.svg)](https://doi.org/10.5281/zenodo.25874841)
 
 ![SPY 5-day volatility, 2000–2025: LightGBM's apparent edge over GARCH(1,1) disappears under walk-forward validation](paper/figures/readme_hero.png)
 

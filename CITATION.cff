@@ -28,5 +28,4 @@ keywords:
   - data leakage
   - Diebold-Mariano test
   - pre-registration
-# After Zenodo mints a DOI, add it here (uncomment and replace):
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.25874841"
